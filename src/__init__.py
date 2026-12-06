@@ -1,0 +1,1 @@
+"""HarmoniQ Music Player package."""
